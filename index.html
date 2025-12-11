@@ -1,0 +1,446 @@
+7<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Food Lover</title>
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer" />
+
+    <link rel="icon" href="img/favicon.ico" />
+    <link rel="stylesheet" href="meda.css">
+    <link rel="stylesheet" href="main.js">
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="images/logo.png" type="image/x-icon" />
+    
+    </head>
+    <body>
+    <header>
+        <div class="logo">
+            <img src="images/logo.png" alt="Food Lover" />
+        </div>
+            <div class="container">
+            <!-- <img src="images/logo.png" alt="food Lover"> -->
+            <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">Gallery</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+            </nav>
+        </div>
+    </header>   <!-------end header--------->
+    <!----------------------------------------------->
+
+
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+        <h1>Welcome To <span>Food Lover</span> Restaurant</h1>
+        <p>Here you can find Most delicacies food in the world</p>
+        <a href="#" class="btn">Book a Table</a>
+        </div>
+    </section><!--end hero-->
+
+
+    <section class="history">
+      <div class="container">
+        <div class="text-content">
+          <h2>The Food Lover history</h2>
+          <p class="sub">More than 25+ years of experience</p>
+
+          
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Consequuntur, quibusdam saepe natus numquam dolorum aliquam ducimus
+            molestias tenetur? Quaerat, atque blanditiis. Debitis voluptatem
+            sequi quibusdam nihil eveniet obcaecati soluta rem.
+          </p>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quaerat
+            nesciunt aspernatur earum sequi consequatur, quasi iste quod nam
+            esse adipisci neque commodi voluptate deserunt architecto rerum.
+          </p>
+          <button class="learn-btn">Learn More</button>
+        </div>
+
+        <div class="image">
+          <img src="images/about_img.png" alt="Food Image" />
+        </div>
+      </div>
+    </section><!----------end history------------->
+
+<!----------------------------------------------------------------->
+<!-- <section class= "Offers">
+            <div class="container">
+            <div class="title">
+                <h2>Our Special Offers</h2>
+                <p>More than 25+ years of exprience</p>
+            </div>
+
+            <div class="Offers-items">
+                <div>
+                <img src="images/offer1.png" alt="Quattro Pasta">
+                <div>
+                <h3>Quattro Pasta</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nemo!</p>
+                <p>
+                <del>55.00$</del>
+                <span class="primary-text">18.00$</span>
+                </p>
+                    </div>
+            </div><!---div one--->
+
+              <!-- <div>
+                  <img src="images/offer2.png" alt="Vegertarian Pasta">
+                  <div>
+                  <h3>Vegertarian Pasta</h3>
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quis!</p>
+                    <p>
+                    <del>45.00$</del>
+                    <span class="primary-text">19.00$</span>
+                    </p>
+              </div>
+          </div>
+
+          <div>
+                  <img src="images/offer3.png" alt="Gluten-Free Pasta">
+                  <div>
+                    <h3>Gluten-Free Pasta</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam!</p>
+                    <p>
+                      <del>44.00$</del>
+                      <span class="primary-text">20.00$</span>
+                    </p>
+                  </div>
+          </div>
+</section>  -->
+<!----------------------------------------------------------------------------->
+<section id="slider">
+    <div id="slider-container">
+
+        <div class="slide fade">
+            <img src="images/offer1.png" alt="">
+            <div class="slide-info">
+                <h2>Our Special Offers</h2>
+                <p>More than 25+ years of experience</p>
+                <h3>Vegetarian Pasta</h3>
+            </div>
+        </div>
+
+        <div class="slide fade">
+            <img src="images/offer2.png" alt="">
+            <div class="slide-info">
+                <h2>Our Special Offers</h2>
+                <p>More than 25+ years of experience</p>
+                <h3>Quattro Pasta</h3>
+            </div>
+        </div>
+
+        <div class="slide fade">
+            <img src="images/offer3.png" alt="">
+            <div class="slide-info">
+                <h2>Our Special Offers</h2>
+                <p>More than 25+ years of experience</p>
+                <h3>Gluten-Free Pasta</h3>
+            </div>
+        </div>
+
+        <!-- الأزرار -->
+        <a id="prev" onclick="plusSlide(-1)">&#10094;</a>
+        <a id="next" onclick="plusSlide(1)">&#10095;</a>
+
+    </div>
+</section>
+
+
+
+
+<!---------------------------------------------------------------------------->
+                <section id="menu">
+                <div class="container">
+                    <div class="title">
+                        <h2>Our Special Menu</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur.</p>
+                    </div>
+                    <div class="menu-items">
+                        <div class="menu-items-left">
+                            <div class="menu-item">
+                                <img src="images/food1.png" alt="LASAL Cheese">
+                                <div>
+                                    <h3>
+                                        LASAL CHEESE
+                                        <span class="primary-text">18.00$</span>
+                                    </h3>
+                                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex, eum.</p>
+                                </div>
+                            </div>
+                            <div class="menu-item big-item">
+                                <img src="images/food2.png" alt="JUMPO CRAB SHRIMP">
+                                <div>
+                                    <h3>
+                                        JUMPO CRAB SHRIMP
+                                        <span class="primary-text">24.00$</span>
+                                    </h3>
+                                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex, eum.</p>
+                                </div>
+                            </div>
+                            <div class="menu-item">
+                                <img src="images/food3.png" alt="KOKTAIL JUCIE">
+                                <div>
+                                    <h3>
+                                        KOKTAIL JUCIE
+                                        <span class="primary-text">12.00$</span>
+                                    </h3>
+                                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex, eum.</p>
+                                </div>
+                            </div>
+                            <div class="menu-item">
+                                <img src="images/food4.png" alt="CAPO STEAK">
+                                <div>
+                                    <h3>
+                                        CAPO STEAK
+                                        <span class="primary-text">60.00$</span>
+                                    </h3>
+                                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex, eum.</p>
+                                </div>
+                            </div>
+                            <div class="menu-item big-item">
+                                <img src="images/food5.png" alt="ORGANIC FRUIT SALAD">
+                                <div>
+                                    <h3>
+                                        ORGANIC FRUIT SALAD
+                                        <span class="primary-text">18.00$</span>
+                                    </h3>
+                                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex, eum.</p>
+                                </div>
+                            </div>
+                            <div class="menu-item">
+                                <img src="images/food6.png" alt="CHEESE PIZZA">
+                                <div>
+                                    <h3>
+                                        CHEESE PIZZA
+                                        <span class="primary-text">18.00$</span>
+                                    </h3>
+                                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex, eum.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-items-right">
+                            <div class="menu-item">
+                                <img src="images/food7.jpeg" alt="KOFTA MEAT">
+                                <div>
+                                    <h3>
+                                        KOFTA MEAT
+                                        <span class="primary-text">40.00$</span>
+                                    </h3>
+                                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex, eum.</p>
+                                </div>
+                            </div>
+                            <div class="menu-item">
+                                <img src="images/food8.jpeg" alt="SPANISH PIES">
+                                <div>
+                                    <h3>
+                                        SPANISH PIES
+                                        <span class="primary-text">14.00$</span>
+                                    </h3>
+                                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex, eum.</p>
+                                </div>
+                            </div>
+                            <div class="menu-item">
+                                <img src="images/food9.jpeg" alt="CHEESE TOST">
+                                <div>
+                                    <h3>
+                                        CHEESE TOST
+                                        <span class="primary-text">6.00$</span>
+                                    </h3>
+                                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex, eum.</p>
+                                </div>
+                            </div>
+                            <div class="menu-item">
+                                <img src="images/food10.jpeg" alt="FRUIT SALAD">
+                                <div>
+                                    <h3>
+                                        FRUIT SALAD
+                                        <span class="primary-text">14.00$</span>
+                                    </h3>
+                                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex, eum.</p>
+                                </div>
+                            </div>
+                            <div class="menu-item big-item">
+                                <img src="images/food11.jpeg" alt="CHICKEN SHAWARMA">
+                                <div>
+                                    <h3>
+                                        CHICKEN SHAWARMA
+                                        <span class="primary-text">14.00$</span>
+                                    </h3>
+                                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex, eum.</p>
+                                </div>
+                            </div>
+                            <div class="menu-item big-item">
+                                <img src="images/food12.jpeg" alt="MEGA CHEESE PIZZA">
+                                <div>
+                                    <h3>
+                                        MEGA CHEESE PIZZA
+                                        <span class="primary-text">30.00$</span>
+                                    </h3>
+                                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex, eum.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <a href="#" class="btn btn-thrid">EXPLORE FULL MENU</a>
+                    </div>
+                </div>
+            </section>
+<!----------------------------------------------------------------------------------------->
+
+
+
+
+<section class="meal-times">
+<div class="daytime-item">
+    <img src="images/breckfastIcon.png" alt="">
+    <h3>Breakfast</h3>
+    <p>8:00 am to 10:00 am</p>
+    </div>
+<div class="daytime-item">
+    <img src="images/lunchIcon.png" alt="">
+    <h3>Lunch</h3>
+    <p>4:00 pm to 7:00 pm</p>
+    </div>
+
+<div class="daytime-item">
+    <img src="images/dinnerIcon.png" alt="">
+    <h3>Dinner</h3>
+    <p>9:00 pm to 1:00 am</p>
+    </div>
+
+<div class="daytime-item">
+    <img src="images/dessertIcon.png" alt="">
+    <h3>Dessert</h3>
+    <p>All Day</p>
+    </div>
+</section>
+<!------------------------------------------------------------------------->
+
+<!-- <section class="gallery">              
+        <div class="container">
+    <h2>Our Food Gallery </h2>
+
+    <div class="images-box">
+
+    <img src="images/gallery1.jpeg" alt="food 1"> 
+
+    <img src="images/gallery2.jpeg" alt="food 2">
+    
+    <img src="images/gallery3.jpeg" alt="food 3">
+
+    <img src="images/gallery4.jpeg" alt="food 4">
+
+    <img src="images/gallery5.jpeg" alt="food 5">
+
+    <img src="images/gallery6.jpeg" alt="food 6"> 
+    
+    </div>
+    </div> <!----end image-box--- -->
+<!-- </section> --> -->
+<!--------------------------------------------------------------->
+
+
+<section id="gallery">
+    <h2 class="section-title">Our Food Gallery</h2>
+
+    <div id="gallery-container">
+        <img src="images/gallery1.jpeg" class="gallery-item" data-index="0">
+        <img src="images/gallery2.jpeg" class="gallery-item" data-index="1">
+        <img src="images/gallery3.jpeg" class="gallery-item" data-index="2">
+        <img src="images/gallery4.jpeg" class="gallery-item" data-index="3">
+        <img src="images/gallery5.jpeg" class="gallery-item" data-index="4">
+        <img src="images/gallery6.jpeg" class="gallery-item" data-index="5">
+    </div>
+</section>
+
+<!-- SLIDER POPUP -->
+<div id="gallery-slider">
+    <span id="close-slider">×</span>
+    <span id="prev-slide" class="slide-btn">‹</span>
+    <img id="slide-image">
+    <span id="next-slide" class="slide-btn">›</span>
+</div>
+
+
+
+
+
+<!--------------------------------------------------------------------------->
+<!-- Contact Start -->
+            <section id="contact">
+                <div class="container">
+                    <div class="text">
+                        <h2>ADDRESS</h2>
+                        <p>
+                            <i class="fa-solid fa-location-dot icon"></i> We-School,Mansoura
+                        </p>
+                        <p>
+                            <i class="fa-solid fa-phone icon"></i> Phone: 01065411961
+                        </p>
+                        <p>
+                            <i class="fa-regular fa-envelope icon"></i> zemad2373@gmail.com
+                        </p>
+                        <h2>WORKING HOURS</h2>
+                        <p>8:00 am to 11:00 pm an Weekdays</p>
+                        <p>11:00 am to 1:00 am an Weekends</p>
+                        <h2>FOLLOW US</h2>
+                        <a href="">
+                            <i class="fa-brands fa-square-facebook"></i>
+                        </a>
+                        <a href="">
+                            <i class="fa-brands fa-square-x-twitter"></i>
+                        </a>
+                        <a href="">
+                            <i class="fa-brands fa-linkedin"></i>
+                        </a>
+                    </div>
+                    <div class="input">
+                        <form method="post" onsubmit="return validation()">
+                            <input type="text" id="fallName" placeholder="FULL NAME">
+                            <input type="email" id="email" placeholder="Email Address">
+                            <input type="text" id="supject" placeholder="Supject">
+                            <textarea name="Message" id="message" placeholder="Message"></textarea>
+                            <button type="submit" class="btn btn-thrid">SEND MESSAGE</button>
+                    </form>
+                        
+                    </div>
+                </div>
+            </section>
+            <!-- Contact End -->
+            <footer>
+                <p>Copyright &copy; 2024 All rights reserved | made by
+                    <b>
+                        <a href="#" target="_blank">We Studen (yousef samir)</a>
+                    </b>
+                </p>
+            </footer>
+
+
+
+
+
+
+
+
+
+
+<script src="main.js"></script>
+</body>
+</html>
